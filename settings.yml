@@ -1,0 +1,20 @@
+---
+strategy: polling
+no_screen_padding: 'no'
+dark_mode: 'no'
+static_data: ''
+polling_verb: get
+polling_url: https://y2ee201-trmnl-backend-gyheaxavd9fbauh6.australiaeast-01.azurewebsites.net/api/v1/tv_quote
+polling_headers: ''
+polling_body: ''
+id: 214847
+custom_fields:
+- keyname: y2ee201
+  field_type: author_bio
+  name: TV Quotes
+  description: Quotes from your favourite TV Shows!!! Currently curating from Seinfeld and Friends. More shows to be added as soon as artwork is generated. API Credit to <a href='https://alakhpc.com/'>Alakhpc</a>
+  category: entertainment
+  github_url: https://github.com/y2ee201
+  email_address: y2ee201.work@gmail.com
+name: TV Quotes
+refresh_interval: 1440
